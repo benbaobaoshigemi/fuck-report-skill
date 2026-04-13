@@ -16,6 +16,12 @@
 
 # 依赖（如缺失需安装）
 
+优先在 skill 根目录运行：
+
+```bash
+python3 scripts/setup_environment.py
+```
+
 优先使用 `uv` 进行依赖管理。
 
 Python 依赖：

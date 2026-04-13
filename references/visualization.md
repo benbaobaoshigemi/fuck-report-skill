@@ -31,6 +31,12 @@
 
 ## 依赖与字体
 
+- 优先在 skill 根目录运行：
+
+```bash
+python3 scripts/setup_environment.py
+```
+
 - 优先使用 `matplotlib` 生成科学图像；按需使用 `pandas`、`numpy`、`scipy`、`seaborn` 和 `pillow`。
 - 若缺少依赖，优先使用：
 
