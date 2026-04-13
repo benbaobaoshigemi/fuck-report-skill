@@ -1,0 +1,57 @@
+# Nature-oriented style variant
+figure.dpi: 100
+figure.facecolor: white
+figure.constrained_layout.use: True
+figure.figsize: 3.5, 2.625
+
+font.size: 7
+font.family: sans-serif
+font.sans-serif: PingFang SC, Hiragino Sans GB, Source Han Sans SC, Noto Sans CJK SC, Arial, Helvetica, DejaVu Sans
+axes.unicode_minus: False
+pdf.fonttype: 42
+ps.fonttype: 42
+
+axes.linewidth: 0.5
+axes.labelsize: 8
+axes.titlesize: 8
+axes.labelweight: normal
+axes.spines.top: False
+axes.spines.right: False
+axes.edgecolor: black
+axes.axisbelow: True
+axes.grid: True
+axes.prop_cycle: cycler('color', ['4C78A8', 'F58518', '54A24B', 'E45756', '72B7B2', 'B279A2', '9D755D', 'BAB0AC'])
+
+grid.color: D1D5DB
+grid.linestyle: --
+grid.linewidth: 0.5
+
+xtick.major.size: 2.5
+xtick.minor.size: 1.5
+xtick.major.width: 0.5
+xtick.minor.width: 0.4
+xtick.labelsize: 6
+xtick.direction: in
+ytick.major.size: 2.5
+ytick.minor.size: 1.5
+ytick.major.width: 0.5
+ytick.minor.width: 0.4
+ytick.labelsize: 6
+ytick.direction: in
+
+lines.linewidth: 1.4
+lines.markersize: 3.2
+lines.markeredgewidth: 0.4
+
+legend.fontsize: 6
+legend.frameon: False
+legend.borderaxespad: 0.4
+
+savefig.dpi: 600
+savefig.format: pdf
+savefig.bbox: tight
+savefig.pad_inches: 0.05
+savefig.transparent: False
+savefig.facecolor: white
+
+image.cmap: viridis

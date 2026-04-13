@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="报告图标">
+  <rect width="256" height="256" rx="56" fill="#0F766E"/>
+  <rect x="56" y="44" width="116" height="168" rx="20" fill="#F8FAFC"/>
+  <path d="M172 44v42h42" fill="none" stroke="#F8FAFC" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M76 98h88M76 130h88M76 162h62" stroke="#0F766E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M176 44v42h42" fill="none" stroke="#0F766E" stroke-width="14" stroke-linejoin="round"/>
+</svg>
